@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS score_record (
+    id SMALLINT PRIMARY KEY CHECK (id = 1),
+    score INTEGER NOT NULL CHECK (score BETWEEN 0 AND 100),
+    scored_at TIMESTAMPTZ NOT NULL
+);
